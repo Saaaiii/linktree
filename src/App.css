@@ -1,0 +1,164 @@
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.merlin-page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f6f4ef;
+  color: #1c1917;
+  display: flex;
+  justify-content: center;
+  padding: 56px 20px 64px;
+}
+
+.merlin-container {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Editorial Rounded-Rectangle Hero Image */
+.merlin-hero-frame {
+  width: 132px;
+  height: 152px;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 30px rgba(28, 25, 23, 0.12);
+  border: 3px solid #ffffff;
+}
+
+.merlin-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Name & Verified Checkmark */
+.merlin-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.merlin-name {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1c1917;
+}
+
+.merlin-verified {
+  color: #2563eb;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+/* Tagline */
+.merlin-bio {
+  font-size: 0.95rem;
+  color: #57534e;
+  margin-bottom: 18px;
+}
+
+/* Minimalist Horizontal Social Icons */
+.merlin-icon-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.merlin-icon-link {
+  color: #1c1917;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.merlin-icon-link:hover {
+  transform: translateY(-2px) scale(1.12);
+  color: #57534e;
+}
+
+/* Compact Toggle Pill */
+.merlin-toggle-btn {
+  padding: 9px 22px;
+  border-radius: 999px;
+  border: 1.5px solid #1c1917;
+  background-color: #1c1917;
+  color: #f6f4ef;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: all 0.2s ease;
+}
+
+.merlin-toggle-btn:hover {
+  background-color: transparent;
+  color: #1c1917;
+}
+
+/* Smooth Drawer Animation */
+.merlin-drawer {
+  width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: max-height 0.4s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.merlin-drawer.open {
+  max-height: 600px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Spacious, Clean Pill Buttons (Merlin Signature Look) */
+.merlin-links-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.merlin-pill-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 18px 28px;
+  background-color: #ffffff;
+  color: #1c1917;
+  border: 1.5px solid #e7e5e4;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(28, 25, 23, 0.04);
+  transition: all 0.2s ease;
+}
+
+.merlin-pill-link:hover {
+  background-color: #1c1917;
+  color: #ffffff;
+  border-color: #1c1917;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(28, 25, 23, 0.14);
+}
