@@ -52,7 +52,7 @@ All personal details, profile image paths, and social links are centralized in t
 
 ```javascript
 const PROFILE = {
-  name: 'Saravana Sakthivel Saisundar',
+  name: 'Saisundar',
   verified: true,
   tagline: 'Software Developer • Tech Enthusiast',
   avatar: '/avatar.jpg',
