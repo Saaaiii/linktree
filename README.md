@@ -1,16 +1,67 @@
-# React + Vite
+# 🔗 Personal Identity & Linktree Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimalist, responsive personal link-in-bio web application built with **React** and **Vite** to showcase my digital identity and connect visitors directly to my social platforms in one click.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** [https://linnktree.netlify.app/](https://linnktree.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Editorial Personal Branding:** Clean, distraction-free layout highlighting profile photo, verified badge, and bio.
+- **Interactive Pop-Out Link Drawer:** Smooth toggleable drawer revealing direct action buttons for social profiles and contact channels.
+- **One-Click Social Routing:** Direct links to **Instagram**, **Facebook**, **WhatsApp**, **LinkedIn**, and **Email**.
+- **Mobile-First & Responsive:** Optimized for fast loading and clean display across mobile phones, tablets, and desktops.
+- **Zero-Backend Architecture:** Pure static frontend deployed on **Netlify** for instant load speeds and 100% uptime.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React 19, Vite
+- **Icons:** React Icons (`react-icons`)
+- **Styling:** Custom CSS3 (Responsive Flexbox, Smooth Transitions, Google Fonts)
+- **Deployment:** Netlify
+
+---
+
+## 🚀 Getting Started Locally
+
+### 1. Clone the repository
+```bash
+git clone https://github.com
+cd YOUR_REPO_NAME
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Run the development server
+```bash
+npm run dev
+```
+Open [http://localhost:5173](http://localhost:5173) in your browser to view the app.
+
+---
+
+## 🎨 Customization
+
+All personal details, profile image paths, and social links are centralized in the `PROFILE` object inside `src/App.jsx`:
+
+```javascript
+const PROFILE = {
+  name: 'Saravana Sakthivel Saisundar',
+  verified: true,
+  tagline: 'Software Developer • Tech Enthusiast',
+  avatar: '/avatar.jpg',
+  // Update socialIcons & links arrays with your URLs
+};
+```
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
